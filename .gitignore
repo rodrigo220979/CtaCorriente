@@ -1,0 +1,16 @@
+# Maven
+/target/
+
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+
+# IDEs varios
+/.idea/
+/*.iml
